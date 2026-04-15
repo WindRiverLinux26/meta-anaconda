@@ -158,7 +158,6 @@ RDEPENDS:${PN} = "bash \
                   python3-core \
                   python3-coverage \
                   python3-crypt-r \
-                  python3-crypt-r \
                   python3-dasbus \
                   python3-dbus-next \
                   python3-iso639 \
