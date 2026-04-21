@@ -51,7 +51,7 @@ When sending patches please take a look at the contribution guide available
 here: https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html
 
 example:
-git send-email -1 -M --to yocto@yoctoproject.org  --subject-prefix=meta-anaconda][PATCH
+git send-email -1 -M --to yocto@lists.yoctoproject.org --subject-prefix=meta-anaconda][PATCH
 
 Limitation
 ----------
