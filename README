@@ -34,7 +34,7 @@ revision: HEAD
 Source code
 -----------
 git://git.yoctoproject.org/meta-anaconda
-http://git.yoctoproject.org/git/meta-anaconda
+https://git.yoctoproject.org/meta-anaconda
 
 Maintenance
 -----------
