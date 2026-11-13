@@ -34,13 +34,12 @@ revision: HEAD
 Source code
 -----------
 git://git.yoctoproject.org/meta-anaconda
-http://git.yoctoproject.org/git/meta-anaconda
+https://git.yoctoproject.org/meta-anaconda
 
 Maintenance
 -----------
-Maintainers: Hongxu Jia <jiahongxujia@163.com> |  <hongxu.jia@windriver.com>
-             Robert Yang <liezhi.yang@windriver.com>
-             Kai Kang <kai.kang@windriver.com>
+Maintainers: Hongxu Jia <jiahongxujia@163.com> |  <hongxujia83@gmail.com>
+             Priyadarshini Babu <priyadarshini.babu@windriver.com>
 
 Contributing
 ------------
@@ -51,7 +50,7 @@ When sending patches please take a look at the contribution guide available
 here: https://docs.yoctoproject.org/dev/contributor-guide/submit-changes.html
 
 example:
-git send-email -1 -M --to yocto@yoctoproject.org  --subject-prefix=meta-anaconda][PATCH
+git send-email -1 -M --to yocto@lists.yoctoproject.org --subject-prefix=meta-anaconda][PATCH
 
 Limitation
 ----------
